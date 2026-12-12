@@ -1,5 +1,5 @@
 // Freischaltung erfolgt später durch Ergänzen der Kapitelnummer.
 window.WEIHNACHTSKOMPASS_CONFIG = {
-  activeChapters: ["00", "01", "02", "03", "04", "05", "06", "07"],
+  activeChapters: ["00", "01", "02", "03", "04", "05", "06", "07", "08"],
   contactFormUrl: "https://forms.cloud.microsoft/r/s840RJHcVL?origin=lprLink"
 };
